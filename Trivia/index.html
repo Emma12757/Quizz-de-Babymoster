@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BABYMONSTER Quiz</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <main class="quiz-card">
+        <p class="eyebrow">PON A PRUEBA TU CONOCIMIENTO DE</p>
+        <h1>BABYMONSTER</h1>
+        <h2 class="question">¿Cuántas canciones tiene el grupo BABYMONSTER?</h2>
+
+        <fieldset class="answers">
+            <legend>Cuantas canciones tiene BABYMOSNTER?</legend>
+            <label class="answer" for="songs-option1">
+                <input type="radio" id="songs-option1" name="songs" value="option1">
+                <span>25</span>
+            </label>
+            <label class="answer" for="songs-option2">
+                <input type="radio" id="songs-option2" name="songs" value="option2">
+                <span>31</span>
+            </label>
+            <label class="answer" for="songs-option3">
+                <input type="radio" id="songs-option3" name="songs" value="option3">
+                <span>30</span>
+            </label>
+        </fieldset>
+
+        <button type="button" onclick="verificarRespuesta('songs', 'resultado-songs')">Verificar respuesta</button>
+        <p id="resultado-songs" class="resultado" aria-live="polite">Aquí aparecerá el resultado</p>
+    </main>
+    <main class="quiz-card">
+        <p class="eyebrow">PON A PRUEBA TU CONOCIMIENTO DE</p>
+        <h1>BABYMONSTER</h1>
+        <h2 class="question">¿Cuál fue la primera miembro de BABYMONSTER en estar en hiatus?</h2>
+        <fieldset class="answers">
+            <legend>Cual fue la primera mienbro de BABYMOSTER en estar en hiatus?</legend>
+            <label class="answer" for="hiatus-option1">
+                <input type="radio" id="hiatus-option1" name="hiatus" value="option1">
+                <span>Ahyeon</span>
+            </label>
+            <label class="answer" for="hiatus-option2">
+                <input type="radio" id="hiatus-option2" name="hiatus" value="option2">
+                <span>Asa</span>
+            </label>
+            <label class="answer" for="hiatus-option3">
+                <input type="radio" id="hiatus-option3" name="hiatus" value="option3">
+                <span>Rami</span>
+            </label>
+        </fieldset>
+        <button type="button" onclick="verificarRespuesta('hiatus', 'resultado-hiatus')">Verificar respuesta</button>
+        <p id="resultado-hiatus" class="resultado" aria-live="polite">Aquí aparecerá el resultado</p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
